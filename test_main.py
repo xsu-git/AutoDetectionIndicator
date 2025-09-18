@@ -94,12 +94,12 @@ class OptimizedTradingSystem:
         )
 
         backtest_results = self.backtester.backtest(signals_df, self.df_tech)
-        logBot.info(json.dumps(backtest_results))
         # 8. 输出结果
         self._print_results(backtest_results)
 
         # 9. 可视化
-        self._visualize_results(backtest_results, signals_df)
+        # self._visualize_results(backtest_results, signals_df)
+        # logBot.info(backtest_results)
 
         return backtest_results
 
